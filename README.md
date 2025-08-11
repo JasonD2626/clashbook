@@ -1,70 +1,112 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 🔧 Technical Implementation
 
-## Available Scripts
+### State Management
+- **React Hooks**: Uses useState and useEffect for state management
+- **Local Storage**: Persists fights, bets, and balance data
+- **Real-time Updates**: Multiple setInterval timers for live updates
 
-In the project directory, you can run:
+### Fight Simulation
+- **Dynamic Events**: Random fight events with realistic commentary
+- **Momentum System**: Fighter momentum affects odds and outcomes
+- **Odds Calculation**: American odds based on probability calculations
+- **Winner Determination**: Based on accumulated momentum
 
-### `npm start`
+### Key Components
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+#### App.js
+- Main application logic and state management
+- Fight lifecycle management
+- Betting system implementation
+- Timer and interval management
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+#### FightCard.js
+- Individual fight display component
+- Real-time countdown and status updates
+- Bet button integration
 
-### `npm test`
+#### BetModal.js
+- Betting interface with wager input
+- Fighter selection and odds display
+- Bet validation and submission
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🎨 Styling
 
-### `npm run build`
+The app uses a dark theme with:
+- **Primary Colors**: Dark backgrounds with green/red accents
+- **Typography**: Clean, modern fonts with good readability
+- **Responsive Design**: Works on mobile and desktop
+- **Visual Feedback**: Color-coded fight statuses and notifications
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🔄 Game Mechanics
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Fight Generation
+- Fights are randomly generated from a pool of fighters
+- No duplicate fighters in simultaneous fights
+- Automatic replacement of ended fights
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Betting Logic
+- Supports American odds format
+- Profit calculation based on odds type
+- Automatic payout processing
+- Balance updates with transaction history
 
-### `npm run eject`
+### Timer System
+- 1-second intervals for countdowns
+- Separate timers for events and fight updates
+- Automatic fight state transitions
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🛠️ Development
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Available Scripts
+- `npm start`: Start development server
+- `npm build`: Build for production
+- `npm test`: Run test suite
+- `npm eject`: Eject from Create React App
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Code Style
+- ES6+ JavaScript with React Hooks
+- Component-based architecture
+- Consistent naming conventions
+- Comprehensive logging for debugging
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📱 Browser Compatibility
 
-## Learn More
+- Chrome (recommended)
+- Firefox
+- Safari
+- Edge
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🔮 Future Enhancements
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Potential features for future versions:
+- User accounts and authentication
+- Leaderboards and statistics
+- More fighter types and fighting styles
+- Tournament modes
+- Social features and sharing
+- Mobile app version
+- Real fighter integration
+- Advanced betting options (parlays, etc.)
 
-### Code Splitting
+## 🤝 Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
 
-### Analyzing the Bundle Size
+## 📄 License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+This project is for educational and entertainment purposes.
 
-### Making a Progressive Web App
+## 🎉 Acknowledgments
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- React team for the excellent framework
+- Create React App for the build setup
+- Community for inspiration and feedback
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Start betting and may the odds be in your favor!** 🍀
