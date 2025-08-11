@@ -32,6 +32,10 @@
 
 ## 🎨 Styling
 
+
+<img width="580" height="580" alt="image" src="https://github.com/user-attachments/assets/ecb02bf3-9da1-458d-8e93-8b5b57c1901e" />
+
+
 The app uses a dark theme with:
 - **Primary Colors**: Dark backgrounds with green/red accents
 - **Typography**: Clean, modern fonts with good readability
