@@ -1,0 +1,69 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #181c23;
+  padding: 24px 16px 16px 24px; /* Reduced left/right padding */
+  color: #fff;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  border-bottom: 1px solid #23272f;
+}
+
+.header__left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.header__logo {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-right: 32px;
+  letter-spacing: -1px;
+}
+
+.header__nav {
+  display: flex;
+  gap: 40px;
+  margin-right: 32px;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+.header__link {
+  color: #bfc9db;
+  text-decoration: none;
+  font-size: 1.08rem;
+  font-weight: 500;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+
+.header__link:hover {
+  color: #fff;
+}
+
+.header__right {
+  font-size: 1.2rem;
+  font-weight: 600;
+  background: #23272f;
+  padding: 8px 32px; /* Wider padding */
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  min-width: 80px; /* Ensure enough width for '500 c' */
+  justify-content: center;
+}
+
+.header__coins {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header__coin-symbol {
+  font-size: 1.1rem;
+  margin-left: 2px;
+  opacity: 0.7;
+  position: static;
+} 

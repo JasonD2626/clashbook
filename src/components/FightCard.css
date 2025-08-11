@@ -1,0 +1,173 @@
+.fightcard {
+  background: #23272f;
+  border-radius: 18px;
+  padding: 28px 32px 20px 32px;
+  margin-bottom: 24px;
+  color: #e6eaf3;
+  box-shadow: 0 2px 12px 0 rgba(0,0,0,0.10);
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  transition: box-shadow 0.2s;
+}
+
+.fightcard--live {
+  border: 1.5px solid #1ed760;
+}
+
+.fightcard--ended {
+  border: 1.5px solid #8fa1c7;
+  opacity: 0.9;
+  background: #1a1e26;
+}
+
+.fightcard__header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 6px;
+  justify-content: flex-start;
+  position: relative;
+}
+
+.fightcard__timer {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #fff;
+  gap: 6px;
+  letter-spacing: 1px;
+}
+.fightcard__timer-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #e53935;
+  margin-right: 4px;
+}
+
+.fightcard__status {
+  font-weight: 600;
+  font-size: 1.08rem;
+  color: #bfc9db;
+}
+.fightcard__status--live {
+  color: #1ed760;
+  animation: live-flash 0.8s infinite alternate;
+}
+
+@keyframes live-flash {
+  0% { opacity: 1; }
+  60% { opacity: 1; }
+  100% { opacity: 0.15; }
+}
+
+.fightcard__viewers {
+  font-size: 1rem;
+  color: #8fa1c7;
+}
+
+.fightcard__title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.fightcard__odds {
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: #bfc9db;
+  margin-bottom: 8px;
+  display: flex;
+  gap: 12px;
+}
+.fightcard__odds1, .fightcard__odds2 {
+  min-width: 48px;
+  display: inline-block;
+  text-align: center;
+}
+.fightcard__odds-sep {
+  color: #444b5a;
+}
+
+.fightcard__meta {
+  display: flex;
+  gap: 32px;
+  font-size: 1.02rem;
+  margin-bottom: 8px;
+  color: #bfc9db;
+}
+.fightcard__creator b {
+  color: #fff;
+  font-weight: 600;
+}
+.fightcard__pot {
+  font-weight: 500;
+}
+
+.fightcard__last-event {
+  font-size: 1.01rem;
+  color: #8fa1c7;
+  margin-bottom: 10px;
+}
+.fightcard__last-event span {
+  font-style: italic;
+}
+
+.fightcard__actions {
+  display: flex;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.fightcard__watch-btn {
+  background: #1ea7fd;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 32px;
+  font-size: 1.08rem;
+  cursor: pointer;
+  margin-right: 8px;
+  transition: background 0.2s;
+}
+.fightcard__watch-btn:hover {
+  background: #1486c9;
+}
+
+.fightcard__bet-btn {
+  background: #353b48;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 32px;
+  font-size: 1.08rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.fightcard__bet-btn:disabled {
+  background: #23272f;
+  color: #8fa1c7;
+  cursor: not-allowed;
+}
+.fightcard__bet-btn:not(:disabled):hover {
+  background: #444b5a;
+}
+
+.fightcard__yourbet {
+  background: #20242c;
+  color: #1ea7fd;
+  font-size: 1.12rem;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 12px 22px;
+  margin: 16px 0 0 0;
+  display: block;
+  border-left: 4px solid #1ea7fd;
+  box-shadow: 0 2px 8px 0 rgba(30,167,253,0.07);
+  text-align: left;
+} 

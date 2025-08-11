@@ -1,0 +1,151 @@
+.bet-modal__overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 1000;
+  background: rgba(24, 28, 35, 0.7);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bet-modal__container {
+  background: #181c23;
+  border-radius: 18px;
+  padding: 36px 36px 32px 36px;
+  min-width: 380px;
+  box-shadow: 0 4px 32px 0 rgba(0,0,0,0.18);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bet-modal__close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: none;
+  border: none;
+  color: #bfc9db;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.bet-modal__title {
+  color: #f7f7f2;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.bet-modal__matchup {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.bet-modal__fighter {
+  background: #23272f;
+  color: #fff;
+  font-size: 1.18rem;
+  font-weight: 600;
+  padding: 10px 28px;
+  border-radius: 10px;
+  margin: 0 6px;
+}
+.bet-modal__fighter--selected {
+  background: #23272f;
+  color: #fff;
+}
+.bet-modal__vs {
+  color: #bfc9db;
+  font-size: 1.1rem;
+  margin: 0 8px;
+}
+
+.bet-modal__inputs {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 18px;
+}
+
+.bet-modal__input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bet-modal__input-group label {
+  color: #8fa1c7;
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+.bet-modal__input-group input {
+  background: #f7f7f2;
+  color: #23272f;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.18rem;
+  padding: 14px 18px;
+  width: 120px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.bet-modal__info {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin: 18px 0 24px 0;
+  color: #bfc9db;
+  font-size: 1.08rem;
+}
+.bet-modal__info b {
+  color: #fff;
+}
+
+.bet-modal__place-btn {
+  width: 100%;
+  background: #1ea7fd;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.25rem;
+  border: none;
+  border-radius: 10px;
+  padding: 18px 0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.bet-modal__place-btn:disabled {
+  background: #23272f;
+  color: #8fa1c7;
+  cursor: not-allowed;
+}
+.bet-modal__place-btn:not(:disabled):hover {
+  background: #1486c9;
+} 
+
+.bet-modal__fighter--select {
+  background: #23272f;
+  color: #fff;
+  font-size: 1.18rem;
+  font-weight: 600;
+  padding: 10px 28px;
+  border-radius: 10px;
+  margin: 0 6px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: border 0.2s, background 0.2s;
+}
+.bet-modal__fighter--select.selected {
+  border: 2px solid #1ea7fd;
+  background: #1e2633;
+  color: #fff;
+}
+.bet-modal__fighter--select:not(.selected):hover {
+  border: 2px solid #444b5a;
+  background: #23272f;
+} 
